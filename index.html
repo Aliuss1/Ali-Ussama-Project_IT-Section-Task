@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Simple Shop</h1>
+        <p>Cart: <span id="count">0</span> items | Total: $<span id="total">0</span></p>
+    </header>
+
+    <main>
+        <h2>Products</h2>
+        <div class="products">
+            <div class="product">
+                <h3>T-shirt</h3>
+                <p>$15</p>
+                <button onclick="addToCart(15)">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Headphones</h3>
+                <p>$30</p>
+                <button onclick="addToCart(30)">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Backpack</h3>
+                <p>$25</p>
+                <button onclick="addToCart(25)">Add to Cart</button>
+            </div>
+        </div>
+        <button class="clear" onclick="clearCart()">Clear Cart</button>
+    </main>
+
+    <footer>Simple Shop — Test Website</footer>
+    <script src="script.js"></script>
+</body>
+</html>
